@@ -6,5 +6,5 @@ The data contain
 4. Unique for 12 degree celcius
 5. Protein list with signal peptide prediction
 6. Secretome prediction using In Silico prediction
-7. Fucntional Classification of secretome prediction in 6
+7. Functional Classification of secretome prediction in 6
 8. Secretome that grow in YP
